@@ -6,11 +6,11 @@ The workflow to create a `Meta Message` on all future resources is done by passi
 
 (1) `metaMessageActive: <boolean>` to flag if it should be on or off
 
-(2) `metaMessage: <object>` an object of attributes to put on the `Meta Message`
+(2) `metaMessage: <object>` an object of attributes to put on the MetaMessage
 
-When updating an `Event`, `Destination`, etc. with a `Meta Message` that does not currently have one, a new `Meta Message` will be created and bound.
+When updating an `Event`, `Destination`, etc. with a MetaMessage that does not currently have one, a new MetaMessage will be created and bound.
 
-A `Meta Message` can be passed the following arguments:
+A MetaMessage can be passed the following arguments:
 
 |Parameter|Example|Notes|
 |---|---|---|
